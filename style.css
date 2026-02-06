@@ -7,6 +7,6 @@
     align-items: center;
     text-align: center;
     margin: auto;
-    margin-top: 200px;
     background: yellow;
+    border: 1px solid black;
 }
